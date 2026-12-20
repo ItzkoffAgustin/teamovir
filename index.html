@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Para Virginia ♡</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Para Virginia ♡">
+<meta property="og:description" content="Algo que preparé para tu cumpleaños.">
+<meta property="og:image" content="https://nuestra-otra-mitad.netlify.app/fotos/destacada.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fdf3f5">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'><path d='M50 86C20 64 4 46 4 28C4 14 15 4 28 4C38 4 46 10 50 18C54 10 62 4 72 4C85 4 96 14 96 28C96 46 80 64 50 86Z' fill='%23d98ba0'/></svg>">
+<style>
+  @font-face{font-family:"Cormorant";src:url(fuentes/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Cormorant";src:url(fuentes/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+  @font-face{font-family:"Cormorant";src:url(fuentes/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+  @font-face{font-family:"Cormorant";src:url(fuentes/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"Vibes";src:url(fuentes/great-vibes-latin-400-normal.woff2) format("woff2");font-display:swap}
+
+  :root{
+    --fondo:#fdf3f5;
+    --fondo-2:#f9e4e9;
+    --rosa:#e8a9b8;
+    --rosa-fuerte:#d98ba0;
+    --vino:#8c4a5c;
+    --tinta:#5b3440;
+    --papel:#fffafb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  *{-webkit-tap-highlight-color:transparent}
+  body{
+    font-family:"Cormorant",Georgia,serif;
+    color:var(--tinta);
+    background:var(--fondo);
+    background-image:
+      radial-gradient(circle at 15% 10%, #fbe3ea 0, transparent 40%),
+      radial-gradient(circle at 85% 30%, #fdeef2 0, transparent 35%),
+      radial-gradient(circle at 30% 80%, #f9e1e8 0, transparent 40%);
+    background-attachment:fixed;
+    font-size:19px;
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  .script{font-family:"Vibes",cursive;font-weight:400}
+  section{position:relative;padding:96px 24px;max-width:960px;margin:0 auto}
+  .titulo{
+    font-family:"Vibes",cursive;
+    font-size:clamp(46px,9vw,72px);
+    color:var(--vino);
+    text-align:center;
+    line-height:1.1;
+    margin-bottom:12px;
+  }
+  .sub{
+    text-align:center;font-style:italic;color:var(--rosa-fuerte);
+    letter-spacing:.04em;margin-bottom:48px;font-size:20px;
+  }
+  .ornamento{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 40px;color:var(--rosa)}
+  .ornamento::before,.ornamento::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--rosa))}
+  .ornamento::after{transform:scaleX(-1)}
+
+  /* pétalos flotando */
+  #petalos{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .petalo{position:absolute;top:-40px;opacity:.55;animation:caer linear forwards}
+  @keyframes caer{
+    to{transform:translate(var(--dx),110vh) rotate(var(--rot));opacity:0}
+  }
+  main{position:relative;z-index:1}
+
+  /* ---------- portada ---------- */
+  .portada{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:40px}
+  .corazon-unido{width:150px;height:135px;margin-bottom:28px;overflow:visible}
+  .corazon-unido .mitad{fill:none;stroke:var(--rosa-fuerte);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .corazon-unido .izq{animation:juntarIzq 2.4s cubic-bezier(.5,0,.2,1) .4s both}
+  .corazon-unido .der{animation:juntarDer 2.4s cubic-bezier(.5,0,.2,1) .4s both}
+  .corazon-unido .relleno{fill:var(--rosa);opacity:0;animation:rellenar 1.2s ease 2.6s forwards}
+  @keyframes juntarIzq{from{transform:translateX(-46px) rotate(-8deg);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+  @keyframes juntarDer{from{transform:translateX(46px) rotate(8deg);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+  @keyframes rellenar{to{opacity:.35}}
+  .portada .hola{font-style:italic;font-size:22px;color:var(--rosa-fuerte);letter-spacing:.12em;text-transform:lowercase;opacity:0;animation:aparecer 1.4s ease 1s forwards}
+  .portada h1{font-family:"Vibes",cursive;font-weight:400;font-size:clamp(42px,13.5vw,110px);color:var(--vino);line-height:1.08;margin:6px 0 22px;opacity:0;animation:aparecer 1.6s ease 1.5s forwards}
+  .portada p.frase{max-width:520px;font-size:22px;font-style:italic;opacity:0;animation:aparecer 1.6s ease 2.4s forwards}
+  .bajar{margin-top:56px;color:var(--rosa-fuerte);text-decoration:none;font-size:15px;letter-spacing:.2em;text-transform:uppercase;opacity:0;animation:aparecer 1.4s ease 3.4s forwards}
+  .bajar span{display:block;margin:10px auto 0;width:1px;height:42px;background:var(--rosa);animation:latido 2s ease-in-out infinite}
+  @keyframes aparecer{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes latido{0%,100%{transform:scaleY(.6);transform-origin:top}50%{transform:scaleY(1)}}
+
+  /* ---------- historia ---------- */
+  .linea{position:relative;max-width:640px;margin:0 auto}
+  .linea::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(var(--rosa),transparent);transform:translateX(-50%)}
+  .momento{position:relative;width:50%;padding:0 40px 56px}
+  .momento:nth-child(odd){margin-left:0;text-align:right}
+  .momento:nth-child(even){margin-left:50%}
+  .momento::after{
+    content:"♡";position:absolute;top:2px;font-size:20px;color:var(--rosa-fuerte);background:var(--fondo);
+    width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;
+  }
+  .momento:nth-child(odd)::after{right:-15px}
+  .momento:nth-child(even)::after{left:-15px}
+  .momento h3{font-family:"Vibes",cursive;font-weight:400;font-size:34px;color:var(--vino);line-height:1.2;margin-bottom:6px}
+  .momento p{font-size:19px}
+
+  /* ---------- fotos ---------- */
+  .galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px;padding:10px}
+  .polaroid{
+    background:#fff;padding:12px 12px 40px;border-radius:3px;
+    box-shadow:0 10px 30px -12px rgba(140,74,92,.35),0 2px 6px rgba(140,74,92,.08);
+    transform:rotate(var(--r,0deg));transition:transform .5s ease, box-shadow .5s ease;
+  }
+  .polaroid:hover{transform:rotate(0) scale(1.04);box-shadow:0 18px 40px -14px rgba(140,74,92,.45)}
+  .polaroid .marco{aspect-ratio:4/5;overflow:hidden;background:linear-gradient(145deg,#fbe5eb,#f6d4de);position:relative}
+  .polaroid img{width:100%;height:100%;object-fit:cover;display:block}
+  .polaroid .vacio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--rosa-fuerte);font-style:italic;font-size:16px;gap:6px}
+  .polaroid figcaption{font-family:"Vibes",cursive;font-size:24px;color:var(--vino);text-align:center;margin-top:10px;line-height:1.2}
+
+  /* ---------- frases ---------- */
+  .frases{max-width:680px;margin:0 auto;text-align:center;min-height:200px;position:relative}
+  .frase-item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity 1.2s ease, transform 1.2s ease;transform:translateY(10px)}
+  .frase-item.activa{opacity:1;transform:none}
+  .frase-item blockquote{font-size:clamp(24px,4.4vw,34px);font-style:italic;line-height:1.4;color:var(--tinta)}
+  .frase-item blockquote::before,.frase-item blockquote::after{color:var(--rosa);font-size:1.2em}
+  .frase-item blockquote::before{content:"“"}
+  .frase-item blockquote::after{content:"”"}
+  .puntos{display:flex;justify-content:center;gap:10px;margin-top:30px}
+  .puntos button{width:8px;height:8px;border-radius:50%;border:none;background:var(--rosa);opacity:.35;cursor:pointer;transition:.4s}
+  .puntos button.activa{opacity:1;transform:scale(1.4);background:var(--rosa-fuerte)}
+
+  .destacada{max-width:560px;margin:0 auto 56px;background:#fff;padding:12px 12px 40px;border-radius:3px;transform:rotate(-1.5deg);
+    box-shadow:0 18px 44px -18px rgba(140,74,92,.45)}
+  .destacada img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+  .destacada figcaption{font-family:"Vibes",cursive;font-size:28px;color:var(--vino);text-align:center;margin-top:8px}
+  /* ---------- carta ---------- */
+  .carta{
+    max-width:640px;margin:0 auto;background:var(--papel);
+    padding:56px 52px 48px;border-radius:4px;position:relative;
+    box-shadow:0 24px 60px -28px rgba(140,74,92,.4);
+    background-image:repeating-linear-gradient(transparent 0 33px,rgba(232,169,184,.18) 33px 34px);
+  }
+  .carta::before{content:"";position:absolute;inset:10px;border:1px solid rgba(217,139,160,.35);border-radius:2px;pointer-events:none}
+  .carta .saludo{font-family:"Vibes",cursive;font-size:40px;color:var(--vino);margin-bottom:14px}
+  .carta p{font-size:20px;line-height:1.7;margin-bottom:18px}
+  .carta .firma{font-family:"Vibes",cursive;font-size:38px;color:var(--vino);text-align:right;margin-top:18px}
+
+  /* ---------- final: la otra mitad ---------- */
+  .final{text-align:center;padding-bottom:110px}
+  .juego{width:240px;height:236px;margin:10px auto 26px;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:visible;display:block}
+  .juego:focus{outline:none}.juego:focus-visible{outline:1px dashed var(--rosa);outline-offset:6px;border-radius:8px}
+  .juego .piel{stroke-width:2;stroke-linejoin:round}
+  .juego .linea{fill:none;stroke:var(--rosa-fuerte);stroke-width:1.6;stroke-linecap:round;opacity:.8}
+  .juego .mia .piel{fill:#f2c4cf;stroke:var(--rosa-fuerte)}
+  .juego .tuya .piel{fill:transparent;stroke:var(--rosa-fuerte);stroke-dasharray:5 6;transition:fill 1s ease}
+  .juego .tuya .linea{opacity:0;transition:opacity 1s ease .3s}
+  .juego .hueco{fill:var(--rosa-fuerte);opacity:0;transition:opacity 1.2s ease .5s}
+  .juego:not(.completo) .tuya .piel{animation:llamar 1.8s ease-in-out infinite}
+  @keyframes llamar{50%{fill:rgba(242,196,207,.45)}}
+  .juego.completo .tuya .piel{fill:#f2c4cf;stroke-dasharray:none}
+  .juego.completo .tuya .linea{opacity:.8}
+  .juego.completo .hueco{opacity:.55;animation:latir 1.4s ease-in-out 1.2s infinite;transform-origin:100px 100px}
+  @keyframes latir{0%,100%{transform:scale(1)}15%{transform:scale(1.07)}30%{transform:scale(1)}45%{transform:scale(1.04)}}
+  .pista{font-style:italic;color:var(--rosa-fuerte);font-size:19px;transition:opacity .6s}
+  .revelado{max-width:560px;margin:10px auto 0;display:none}
+  .revelado.ver{display:block;animation:aparecer 1.6s ease .4s both}
+  .revelado h2{font-family:"Vibes",cursive;font-weight:400;font-size:clamp(44px,9vw,64px);color:var(--vino);line-height:1.15;margin-bottom:12px}
+  .revelado p{font-size:21px;font-style:italic}
+  .chispa{position:fixed;pointer-events:none;z-index:5;color:var(--rosa-fuerte);animation:volar 1.8s ease-out forwards}
+  @keyframes volar{to{transform:translate(var(--x),var(--y)) scale(.4);opacity:0}}
+
+
+  /* ---------- sobre de entrada + música ---------- */
+  #sobre{display:none}
+  .js #sobre{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+    background:var(--fondo);background-image:radial-gradient(circle at 50% 40%,#fbe3ea 0,transparent 55%);cursor:pointer;transition:opacity 1.2s ease, visibility 1.2s}
+  #sobre.fuera{opacity:0;visibility:hidden}
+  #sobre .para{font-family:"Vibes",cursive;font-size:clamp(48px,11vw,72px);color:var(--vino);line-height:1}
+  #sobre .toca{font-style:italic;color:var(--rosa-fuerte);letter-spacing:.12em;font-size:18px;animation:respirar 2.4s ease-in-out infinite}
+  #sobre svg{width:64px;animation:latir 1.6s ease-in-out infinite}
+  @keyframes respirar{50%{opacity:.45}}
+  .js body.cerrado{overflow:hidden}
+  .js body.cerrado .portada *,.js body.cerrado .portada{animation-play-state:paused!important}
+  #musica{position:fixed;right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;display:flex;align-items:center;gap:8px;
+    background:rgba(255,250,251,.92);border:1px solid var(--rosa);color:var(--vino);border-radius:999px;padding:8px 14px 8px 10px;
+    font-family:"Cormorant",serif;font-style:italic;font-size:15px;cursor:pointer;box-shadow:0 6px 20px -10px rgba(140,74,92,.5);backdrop-filter:blur(4px)}
+  html:not(.js) #musica{display:none}
+  #musica .nota{font-size:13px;line-height:1;font-style:normal}
+  #musica{background:var(--rosa-fuerte)!important;color:#fff!important;border-color:var(--rosa-fuerte)!important;font-style:normal!important;font-size:17px!important;letter-spacing:.04em;padding:10px 20px 10px 16px!important;gap:10px!important}
+  #musica .ondas i{background:#fff!important}
+  #musica.sonando{background:rgba(255,250,251,.95)!important;color:var(--vino)!important;border-color:var(--rosa)!important}
+  #musica.sonando .ondas i{background:var(--rosa-fuerte)!important}
+  #musica:not(.sonando) .ondas{display:none!important}
+  #musica.sonando .nota{display:none}
+  #musica .ondas{display:flex;gap:2px;align-items:flex-end;height:14px}
+  #musica .ondas i{width:3px;background:var(--rosa-fuerte);border-radius:2px;height:4px}
+  #musica.sonando .ondas i{animation:onda 1s ease-in-out infinite}
+  #musica.sonando .ondas i:nth-child(2){animation-delay:.2s}#musica.sonando .ondas i:nth-child(3){animation-delay:.4s}
+  @keyframes onda{50%{height:14px}}
+  #yt-caja{position:fixed;left:-400px;top:0;width:200px;height:200px;opacity:0;pointer-events:none}
+  #yt-caja.visible{left:auto;right:16px;top:auto;bottom:84px;width:auto;height:auto;opacity:1;pointer-events:auto;z-index:16;
+    background:rgba(255,250,251,.96);border:1px solid var(--rosa);border-radius:14px;padding:10px;box-shadow:0 10px 30px -12px rgba(140,74,92,.5);text-align:center}
+  #yt-caja.visible iframe{width:180px;height:101px;border-radius:8px;display:block}
+  #yt-caja p{display:none;font-style:italic;color:var(--vino);font-size:15px;margin-top:6px}
+  #yt-caja.visible p{display:block}
+  .video-nuestro{max-width:320px;margin:40px auto 0;background:#fff;padding:12px 12px 40px;border-radius:3px;transform:rotate(1.5deg);
+    box-shadow:0 18px 44px -18px rgba(140,74,92,.45)}
+  .video-nuestro video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;background:#f6d4de}
+  /* botoncito de música, sutil en la esquina */
+  #nota-btn{position:fixed;z-index:16;right:calc(14px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));
+    height:36px;padding:0 14px 0 12px;gap:8px;border-radius:999px;border:1px solid var(--rosa);background:rgba(255,250,251,.88);backdrop-filter:blur(6px);
+    color:var(--vino);font-family:"Cormorant",serif;font-size:16px;letter-spacing:.03em;display:none;align-items:center;justify-content:center;cursor:pointer;
+    box-shadow:0 6px 18px -10px rgba(140,74,92,.5);transition:transform .3s ease, opacity .3s ease;opacity:.9}
+  #nota-btn:hover{opacity:1;transform:scale(1.06)}
+  #nota-btn.ver{display:flex}
+  #nota-btn .nota{font-size:11px;line-height:1;color:var(--rosa-fuerte)}
+  #nota-btn .ondas{display:none;gap:2px;align-items:flex-end;height:14px}
+  #nota-btn .ondas i{width:3px;height:4px;background:var(--rosa-fuerte);border-radius:2px;animation:onda 1s ease-in-out infinite}
+  #nota-btn .ondas i:nth-child(2){animation-delay:.2s}#nota-btn .ondas i:nth-child(3){animation-delay:.4s}
+  #nota-btn.sonando .ondas{display:flex}
+  #nota-btn.sonando .nota{display:none}
+  /* el reproductor de Spotify queda escondido; solo asoma chiquito si el celular pide tocar play */
+  #spotify-pop{position:fixed;z-index:16;left:-9999px;bottom:0;width:300px;opacity:0;pointer-events:none}
+  #spotify-pop.abierto{left:auto;right:calc(14px + env(safe-area-inset-right));bottom:auto;top:calc(60px + env(safe-area-inset-top));
+    width:min(300px, calc(100vw - 28px));opacity:1;pointer-events:auto;border-radius:14px;overflow:hidden;box-shadow:0 12px 30px -12px rgba(140,74,92,.55)}
+  #spotify-pop iframe{display:block}
+  footer{text-align:center;padding:0 24px 40px;font-style:italic;color:var(--rosa-fuerte);font-size:16px;position:relative;z-index:1}
+
+  /* aparición al hacer scroll */
+  .js .revelar{opacity:0;transform:translateY(24px);transition:opacity 1.2s ease, transform 1.2s ease}
+  .js .revelar.visible{opacity:1;transform:none}
+
+  @media (max-width:720px){
+    body{font-size:18px}
+    section{padding:72px 20px}
+    .galeria{grid-template-columns:repeat(2,1fr);gap:24px 16px}
+    .polaroid{padding:8px 8px 28px}
+    .galeria .polaroid:last-child:nth-child(odd){grid-column:1 / -1;width:calc(50% - 8px);justify-self:center}
+    .polaroid figcaption{font-size:20px}
+    .linea::before{left:14px}
+    .momento,.momento:nth-child(even),.momento:nth-child(odd){width:100%;margin-left:0;text-align:left;padding:0 0 44px 46px}
+    .momento:nth-child(odd)::after,.momento:nth-child(even)::after{left:-1px;right:auto}
+    .carta{padding:44px 28px 36px}
+    .carta p{font-size:19px}
+  }
+
+  @media (max-width:720px){
+    body{background-attachment:scroll}
+    /* botón de música compacto: solo el ícono, para no tapar texto */
+    #musica{right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));min-height:44px}
+    #musica .ondas{height:16px}
+    #yt-caja.visible{left:12px;right:12px;bottom:calc(72px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;text-align:left}
+    #yt-caja.visible iframe{width:128px;height:72px;flex:none}
+    #yt-caja.visible p{margin:0;font-size:16px}
+    .portada{padding-left:18px;padding-right:18px}
+    .portada p.frase{font-size:20px}
+    .titulo{margin-bottom:8px}
+    .sub{margin-bottom:36px;font-size:18px}
+    .frases{min-height:170px}
+    .destacada{margin-bottom:40px;padding:8px 8px 28px}
+    .video-nuestro{max-width:280px}
+    .juego{width:210px;height:206px}
+  }
+  @media (max-width:380px){
+    section{padding:64px 16px}
+    .galeria{gap:18px 12px;padding:4px}
+    .carta{padding:36px 22px 30px}
+    .carta p{font-size:18px}
+    .momento,.momento:nth-child(even),.momento:nth-child(odd){padding-left:40px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body class="cerrado">
+<div id="sobre" role="button" tabindex="0" aria-label="Abrir">
+  <svg viewBox="0 0 100 90" aria-hidden="true"><path d="M50 86C20 64 4 46 4 28C4 14 15 4 28 4C38 4 46 10 50 18C54 10 62 4 72 4C85 4 96 14 96 28C96 46 80 64 50 86Z" fill="#e8a9b8"/></svg>
+  <div class="para">Para Virginia</div>
+  <div class="toca">tocá para abrir ♡</div>
+</div>
+<div id="spotify-pop"><div id="spotify"></div></div>
+<button id="nota-btn" aria-label="Reproducir nuestra canción"><span class="nota">▶</span><span class="ondas"><i></i><i></i><i></i></span><span class="txt">Reproducir</span></button>
+<div id="petalos" aria-hidden="true"></div>
+
+<main>
+  <!-- PORTADA -->
+  <header class="portada">
+    <svg class="corazon-unido" viewBox="0 0 100 90" aria-hidden="true">
+      <path class="relleno" d="M50 86C20 64 4 46 4 28C4 14 15 4 28 4C38 4 46 10 50 18C54 10 62 4 72 4C85 4 96 14 96 28C96 46 80 64 50 86Z"/>
+      <path class="mitad izq" d="M50 86C20 64 4 46 4 28C4 14 15 4 28 4C38 4 46 10 50 18"/>
+      <path class="mitad der" d="M50 18C54 10 62 4 72 4C85 4 96 14 96 28C96 46 80 64 50 86"/>
+    </svg>
+    <h1>Feliz cumpleaños,<br>mi amor</h1>
+    <p class="frase">Una noche te mostré la mitad de un corazón, y vos me devolviste la otra mitad. Desde ese momento, está completo.</p>
+    <a class="bajar" href="#historia">nuestra historia<span></span></a>
+  </header>
+
+  <!-- HISTORIA -->
+  <section id="historia">
+    <h2 class="titulo revelar">Cómo empezó todo</h2>
+    <p class="sub revelar">Bariloche, una noche de invierno</p>
+    <div class="linea">
+      <div class="momento revelar">
+        <h3>Un bar de siempre</h3>
+        <p>Era mi bar de todas las noches. Vos estabas en Bariloche por la temporada de invierno, lejos de tu Uruguay. Ninguno de los dos sabía que esa noche iba a ser distinta.</p>
+      </div>
+      <div class="momento revelar">
+        <h3>Las miradas</h3>
+        <p>Yo te miraba. Vos me mirabas. Y ninguno se animaba a decir nada, como si los dos estuviéramos esperando una excusa.</p>
+      </div>
+      <div class="momento revelar">
+        <h3>Medio corazón</h3>
+        <p>Entonces levanté la mano y te hice la mitad de un corazón. Y vos, sin dudar, hiciste la otra mitad. Ahí empezó todo.</p>
+      </div>
+      <div class="momento revelar">
+        <h3>La esquina</h3>
+        <p>Antes de que te fueras, en la esquina del bar, nos dimos el primer beso. Todavía me acuerdo del frío y de que no me importó nada.</p>
+      </div>
+      <div class="momento revelar">
+        <h3>Me vine por vos</h3>
+        <p>El 5 de marzo crucé el río y me vine a Uruguay, por vos. Ese día empezamos a ser nosotros, de verdad.</p>
+      </div>
+      <div class="momento revelar">
+        <h3>Y acá estamos</h3>
+        <p>De aquella esquina en Bariloche a nuestra casa, juntos. Lo que empezó con dos manos sigue creciendo todos los días.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOTOS -->
+  <section id="fotos">
+    <h2 class="titulo revelar">Nosotros</h2>
+    <p class="sub revelar">algunos de mis momentos favoritos</p>
+    <!-- Para cambiar fotos: poné tus imágenes en la carpeta "fotos" con estos nombres (foto1.jpg ... foto9.jpg) y cambiá los textos de abajo -->
+    <div class="galeria">
+      <figure class="polaroid revelar" style="--r:-3deg"><div class="marco"><img src="fotos/foto1.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:2deg"><div class="marco"><img src="fotos/foto2.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:-1.5deg"><div class="marco"><img src="fotos/foto3.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:2.5deg"><div class="marco"><img src="fotos/foto4.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:-2deg"><div class="marco"><img src="fotos/foto5.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:1.5deg"><div class="marco"><img src="fotos/foto6.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:-2.5deg"><div class="marco"><img src="fotos/foto7.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:2deg"><div class="marco"><img src="fotos/foto8.jpg" alt="Nosotros"></div></figure>
+      <figure class="polaroid revelar" style="--r:-1deg"><div class="marco"><img src="fotos/foto9.jpg" alt="Nosotros"></div></figure>
+    </div>
+  </section>
+
+  <!-- FRASES -->
+  <section id="frases">
+    <h2 class="titulo revelar">Lo que siento</h2>
+    <div class="ornamento revelar">♡</div>
+    <div class="frases revelar" id="frases-caja">
+      <div class="frase-item activa"><blockquote>Me hacés reír hasta en los días en que no tengo ganas de nada.</blockquote></div>
+      <div class="frase-item"><blockquote>Con vos, hasta lo más simple se vuelve especial.</blockquote></div>
+      <div class="frase-item"><blockquote>Me alcanza con verte despertar para saber que el día ya salió bien.</blockquote></div>
+      <div class="frase-item"><blockquote>Si tuviera que elegir de nuevo, te elegiría a vos. Una y mil veces.</blockquote></div>
+      <div class="frase-item"><blockquote>Sos mi lugar favorito para volver.</blockquote></div>
+      <div class="frase-item"><blockquote>Mi lugar en el mundo no es una ciudad. Es al lado tuyo.</blockquote></div>
+    </div>
+    <div class="puntos" id="puntos"></div>
+  </section>
+
+  <!-- CARTA -->
+  <section id="carta">
+    <h2 class="titulo revelar">Para vos</h2>
+    <p class="sub revelar">algo nuestro, escrito para hoy</p>
+    <figure class="destacada revelar"><img src="fotos/destacada.jpg" alt="Nosotros"></figure>
+    <article class="carta revelar">
+      <div class="saludo">Mi amor,</div>
+      <p>Hoy es tu cumpleaños y quise hacerte algo distinto: un lugarcito solo para vos, para que lo abras cuando quieras y te acuerdes de lo mucho que te quiero.</p>
+      <p>Desde que estás en mi vida, todo tiene otro color. Los días comunes se volvieron lindos, las cosas simples se volvieron especiales, y cualquier lugar se siente casa si estás vos.</p>
+      <p>Gracias por tu paciencia, por tu cariño, por tus abrazos y por tu risa. Gracias por acompañarme, por creer en mí y por elegirme todos los días.</p>
+      <p>Te deseo un año hermoso, lleno de alegrías y de todo lo que soñás. Y espero estar a tu lado para festejar cada uno de esos momentos.</p>
+      <p>Feliz cumpleaños, Virginia. Te amo.</p>
+      <div class="firma">Agustín</div>
+    </article>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" id="final">
+    <h2 class="titulo revelar">Una última cosa</h2>
+    <p class="sub revelar">como aquella noche, yo ya puse mi mano…</p>
+    <svg class="juego revelar" id="juego" viewBox="-4 0 208 204" role="button" tabindex="0" aria-label="Completá el corazón con tu mano">
+      <path class="hueco" d="M100 72 C92 52 78 42 64 44 C46 46 36 62 38 80 C40 104 70 126 100 151 C130 126 160 104 162 80 C164 62 154 46 136 44 C122 42 108 52 100 72 Z"/>
+      <g class="mia">
+        <path class="piel" d="M100 72 C92 52 78 42 64 44 C46 46 36 62 38 80 C40 104 70 126 98 150 C102 156 99 163 92 164 C78 163 64 154 54 147 C47 160 45 178 47 202 L6 202 C6 176 8 152 12 130 C5 98 9 58 33 33 C52 15 80 11 97 24 C108 33 111 50 104 63 C102 67 101 70 100 72 Z"/>
+        <path class="linea" d="M41 95 C30 72 36 42 62 33 C80 27 95 34 101 44"/>
+        <path class="linea" d="M24 118 C14 84 22 40 56 24 C70 18 84 18 94 24"/>
+        <path class="linea" d="M42 100 C46 112 50 124 54 147"/>
+      </g>
+      <g class="tuya" transform="translate(200 0) scale(-1 1)">
+        <path class="piel" d="M100 72 C92 52 78 42 64 44 C46 46 36 62 38 80 C40 104 70 126 98 150 C102 156 99 163 92 164 C78 163 64 154 54 147 C47 160 45 178 47 202 L6 202 C6 176 8 152 12 130 C5 98 9 58 33 33 C52 15 80 11 97 24 C108 33 111 50 104 63 C102 67 101 70 100 72 Z"/>
+        <path class="linea" d="M41 95 C30 72 36 42 62 33 C80 27 95 34 101 44"/>
+        <path class="linea" d="M24 118 C14 84 22 40 56 24 C70 18 84 18 94 24"/>
+        <path class="linea" d="M42 100 C46 112 50 124 54 147"/>
+      </g>
+    </svg>
+    <p class="pista revelar" id="pista">poné la tuya: tocá la otra mano</p>
+    <div class="revelado" id="revelado">
+      <h2>Como aquella noche</h2>
+      <p>Cada vez que la completás, me volvés a elegir. Gracias por ser mi otra mitad. Feliz cumpleaños, mi amor. ♡</p>
+      <figure class="video-nuestro">
+        <video id="video-nuestro" src="fotos/video.mp4" poster="fotos/video-portada.jpg" muted loop playsinline preload="metadata"></video>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>hecho con amor por Agustín, para Virginia</footer>
+
+<script>
+  // ---------- Sobre + canción (YUKON, desde Spotify) ----------
+  let spotify = null, abierto = false, pausado = true;
+  const notaBtn = document.getElementById('nota-btn');
+  const pop = document.getElementById('spotify-pop');
+  try { const tag = document.createElement('script'); tag.src = 'https://open.spotify.com/embed/iframe-api/v1'; tag.async = true; document.head.appendChild(tag); } catch (e) {}
+  window.onSpotifyIframeApiReady = (IFrameAPI) => {
+    IFrameAPI.createController(document.getElementById('spotify'),
+      { uri: 'spotify:track:3P4G1M7uC60ukJlT63pqCu', width: '100%', height: 80 },
+      (controller) => {
+        spotify = controller;
+        controller.addListener('ready', () => { if (abierto) { try { controller.play(); } catch (e) {} } });
+        controller.addListener('playback_update', e => {
+          pausado = e.data.isPaused;
+          notaBtn.classList.toggle('sonando', !pausado);
+          notaBtn.querySelector('.txt').textContent = pausado ? 'Reproducir' : 'Pausar';
+          if (!pausado) pop.classList.remove('abierto');
+        });
+      });
+  };
+  // si el celular no dejó arrancar la música sola, asoma el reproductor chiquito para tocar play
+  const revisar = () => setTimeout(() => { if (spotify && pausado) pop.classList.add('abierto'); }, 1800);
+  function abrir() {
+    if (abierto) return;
+    abierto = true;
+    document.getElementById('sobre').classList.add('fuera');
+    document.body.classList.remove('cerrado');
+    notaBtn.classList.add('ver');
+    if (spotify) { try { spotify.play(); } catch (e) {} }
+  }
+  document.getElementById('sobre').addEventListener('click', abrir);
+  document.getElementById('sobre').addEventListener('touchend', e => { e.preventDefault(); abrir(); });
+  document.getElementById('sobre').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') abrir(); });
+  notaBtn.addEventListener('click', () => {
+    if (pop.classList.contains('abierto')) { pop.classList.remove('abierto'); return; }
+    if (!spotify) return;
+    try { spotify.togglePlay(); } catch (e) {}
+    if (pausado) revisar();
+  });
+
+  // Fotos que todavía no están: muestra un marco rosado en lugar de una imagen rota
+  document.querySelectorAll('.polaroid img').forEach(img => {
+    const vacio = () => {
+      img.remove();
+      const d = document.createElement('div');
+      d.className = 'vacio';
+      d.innerHTML = '<span style="font-size:28px">♡</span><span>nuestra foto</span>';
+      img.parentNode || null;
+      return d;
+    };
+    const marco = img.parentElement;
+    img.addEventListener('error', () => { marco.appendChild(vacio()); });
+    if (img.complete && img.naturalWidth === 0) { marco.appendChild(vacio()); }
+  });
+
+  // Aparición suave al hacer scroll
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll('.revelar').forEach(el => obs.observe(el));
+
+  // Pétalos y corazoncitos cayendo
+  const capa = document.getElementById('petalos');
+  const formas = ['♡', '❀', '·', '♡'];
+  function petalo() {
+    const p = document.createElement('span');
+    p.className = 'petalo';
+    p.textContent = formas[Math.floor(Math.random() * formas.length)];
+    p.style.left = Math.random() * 100 + 'vw';
+    p.style.fontSize = (10 + Math.random() * 14) + 'px';
+    p.style.color = Math.random() > .5 ? '#e8a9b8' : '#f2c4cf';
+    p.style.setProperty('--dx', (Math.random() * 120 - 60) + 'px');
+    p.style.setProperty('--rot', (Math.random() * 360) + 'deg');
+    p.style.animationDuration = (9 + Math.random() * 8) + 's';
+    capa.appendChild(p);
+    setTimeout(() => p.remove(), 18000);
+  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (let i = 0; i < 6; i++) setTimeout(petalo, i * 900);
+    setInterval(petalo, 1400);
+  }
+
+  // Frases que van rotando
+  const items = [...document.querySelectorAll('.frase-item')];
+  const puntos = document.getElementById('puntos');
+  let actual = 0, timer;
+  items.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.setAttribute('aria-label', 'Frase ' + (i + 1));
+    b.onclick = () => { mostrar(i); reiniciar(); };
+    puntos.appendChild(b);
+  });
+  function mostrar(i) {
+    items[actual].classList.remove('activa');
+    puntos.children[actual].classList.remove('activa');
+    actual = i;
+    items[actual].classList.add('activa');
+    puntos.children[actual].classList.add('activa');
+  }
+  function reiniciar() { clearInterval(timer); timer = setInterval(() => mostrar((actual + 1) % items.length), 6000); }
+  mostrar(0); reiniciar();
+  // altura de la caja según la frase más larga
+  function ajustar() {
+    const caja = document.getElementById('frases-caja');
+    let max = 0;
+    items.forEach(it => { it.style.position = 'relative'; max = Math.max(max, it.offsetHeight); it.style.position = ''; });
+    caja.style.minHeight = max + 'px';
+  }
+  addEventListener('load', ajustar); addEventListener('resize', ajustar);
+
+  // La otra mitad
+  const juego = document.getElementById('juego');
+  function completar(ev) {
+    if (juego.classList.contains('completo')) return;
+    juego.classList.add('completo');
+    document.getElementById('pista').style.opacity = 0;
+    document.getElementById('revelado').classList.add('ver');
+    const v = document.getElementById('video-nuestro'); setTimeout(() => { v.play().catch(() => { v.controls = true; }); }, 1200);
+    setTimeout(() => { document.getElementById('revelado').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 1400);
+    const r = juego.getBoundingClientRect();
+    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    for (let i = 0; i < 26; i++) {
+      const c = document.createElement('span');
+      c.className = 'chispa';
+      c.textContent = '♡';
+      c.style.left = cx + 'px'; c.style.top = cy + 'px';
+      c.style.fontSize = (12 + Math.random() * 18) + 'px';
+      const ang = Math.random() * Math.PI * 2, dist = 80 + Math.random() * 160;
+      c.style.setProperty('--x', Math.cos(ang) * dist + 'px');
+      c.style.setProperty('--y', Math.sin(ang) * dist - 40 + 'px');
+      document.body.appendChild(c);
+      setTimeout(() => c.remove(), 1900);
+    }
+  }
+  juego.addEventListener('click', completar);
+  juego.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); completar(); } });
+</script>
+</body>
+</html>
